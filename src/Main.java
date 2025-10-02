@@ -1,15 +1,20 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.ArrayList;
+import java.util.List;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        List<Persona> lstPersona = new ArrayList<>();
+        Persona C1 = new Cliente("Pedro", "Lopez", "10001", 23, "Auxiliar", "AUX212");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+
+
+        Persona E1 = new Empleado( "LORENA", "GIL" , "211212" , 34 , "INDEFINIDO", "23000000");
+
+
+        lstPersona.add(C1);
+        lstPersona.add(E1);
+
+        for (Persona p : lstPersona) {
+            System.out.println(p.mostrar_info());
         }
-    }
-}
+    } }
